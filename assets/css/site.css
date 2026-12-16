@@ -401,11 +401,12 @@ div.related:has(>a:only-child){grid-template-columns:1fr}
 .article-meta img{width:38px;height:38px;object-fit:cover;object-position:top;border:var(--b);background:#000}
 .toc{border:var(--b);padding:20px 22px;font-size:.93rem;background:#fff}
 .toc h4{font:600 .68rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
-.toc ol{margin:0;padding-left:1.2em}
+.toc ol{margin:0;padding-left:2em}
 .toc li{margin:8px 0}
 .toc li::marker{font-family:var(--mono);color:var(--blue)}
 .toc a{color:var(--ink);text-decoration:none;font-weight:600}
 .toc a:hover{color:var(--blue)}
+aside.sticky{max-height:calc(100vh - 124px);overflow-y:auto}
 .author-box{display:flex;gap:18px;align-items:center;border:var(--b);padding:22px;margin-top:48px;background:#fff}
 .author-box img{width:72px;height:72px;object-fit:cover;object-position:top;background:#000;border:var(--b)}
 .author-box p{margin:0;font-size:.94rem;color:var(--muted)}
