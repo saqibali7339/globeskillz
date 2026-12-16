@@ -153,6 +153,7 @@ G.posts = [
     "desc": "Moving from Shopify to BigCommerce? This guide covers the data move, theme rebuild, 301 redirects, costs, and timelines so you keep your rankings.",
     "excerpt": "Moving a store from Shopify to BigCommerce is a data move, a theme rebuild, and an SEO job in one. This guide walks through the three migration methods, what transfers and what does not, the redirect map that protects your rankings, and what the move costs and how long it takes.",
     "service": "shopify-migration",
+    "hideRelated": true,
     "toc": [
       "The short answer",
       "Why stores move from Shopify to BigCommerce",
@@ -832,7 +833,7 @@ const faqFromBody = (body) => {
 </div></section>
 <section class="section"><div class="container"><div class="split" style="grid-template-columns:240px 1fr">
   <aside class="sticky"><nav class="toc" aria-label="Contents"><h4>Contents</h4><ol>${p.toc.map((t,i)=>`<li><a href="#s${i+1}">${G.esc(t)}</a></li>`).join('')}</ol></nav>
-    <a class="related" style="display:block;margin-top:16px" href="${R}services/${svc.slug}/"><span style="display:block;padding:18px;border:1px solid var(--line);border-radius:12px;font-weight:650;color:var(--ink)">Related service<span style="display:block;font-weight:400;color:var(--muted);font-size:.88rem;margin-top:4px">${G.esc(svc.short)} →</span></span></a></aside>
+    ${p.hideRelated ? '' : `<a class="related" style="display:block;margin-top:16px" href="${R}services/${svc.slug}/"><span style="display:block;padding:18px;border:1px solid var(--line);border-radius:12px;font-weight:650;color:var(--ink)">Related service<span style="display:block;font-weight:400;color:var(--muted);font-size:.88rem;margin-top:4px">${G.esc(svc.short)} →</span></span></a>`}</aside>
   <article class="prose" style="max-width:760px">${p.body}
     <div class="author-box"><img src="${R}assets/brand/saqib-ali.jpg" alt="Saqib Ali" width="72" height="72" loading="lazy"><p><b style="color:var(--ink)">Saqib Ali</b> runs Globe Skillz, a Shopify SEO studio with development built in. Since 2019 he has worked on 180+ projects for merchants in 42 countries. <a href="${R}about/">More about Saqib →</a></p></div>
   </article>
