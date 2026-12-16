@@ -30,7 +30,7 @@ G.services.push(
 <h2>Built for recovery, not shortcuts</h2>
 <p>A lot of stores I take on were hit by an algorithm update. The fix is almost never another trick. It’s fewer, better pages: merging thin collections, removing auto-generated pages, and showing real expertise. Google is rewarding exactly that right now, and it’s how every engagement here is run.</p>
 <div class="callout"><b>Worldwide, one timezone overlap.</b> I work with stores in the US, UK, EU, Australia, the Gulf and Pakistan. Every client gets a fixed window of overlapping working hours and a direct WhatsApp line.</div>`,
-  proof:'vytal',
+  proof:'vytal', proofWide:true,
   faqs:[
     {q:'How long does Shopify SEO take to show results?',a:'Technical fixes on an established store often show up in Search Console within 4–8 weeks. New collection content and links usually take 3–6 months to reach their full effect. A brand-new domain takes longer. On the discovery call I’ll give you a realistic range for your niche.'},
     {q:'Do I need SEO apps on Shopify?',a:'Usually not many. Most SEO-app features (schema, meta tags, redirects) are better handled in the theme or with Shopify’s built-in tools. Fewer apps also means a faster store. I’ll tell you which apps to keep and which to remove.'},
@@ -69,7 +69,7 @@ G.services.push(
 <li>A 30-minute call to go through questions</li></ul>
 <h2>Algorithm-hit stores</h2>
 <p>If your traffic dropped after a core, spam or helpful-content update, the audit includes a look at quality: thin or near-duplicate pages, doorway-style location or keyword pages, and content that doesn’t show first-hand expertise. These are the patterns updates penalize, and fixing them is usually the first step to recovering.</p>`,
-  proof:'scaleup',
+  proof:'scaleup', proofWide:true,
   faqs:[
     {q:'How much does a Shopify SEO audit cost?',a:'Audits start at $200 for stores up to roughly 1,000 URLs. Larger catalogs or multi-market setups are quoted after a quick look. If you start a monthly retainer within 30 days, the audit fee is credited back.'},
     {q:'Will you implement the fixes?',a:'If you want me to. Many clients hand the audit to their in-house developer. Others hire me to implement it as a fixed project or as part of a retainer.'},
@@ -213,7 +213,7 @@ G.services.push(
 <li>Pointing to a page that deserves it, usually a guide or collection</li></ul>
 <h2>Links work best with good pages</h2>
 <p>I build links alongside technical and content work, not on their own. Links pointing to a thin collection page don’t do much. The same links pointing to a strong collection page can move it onto page one.</p>`,
-  proof:'diamonds',
+  proof:'diamonds', proofWide:true,
   faqs:[
     {q:'How many backlinks will I get per month?',a:'It depends on the budget and the niche. I’ll commit to a quality bar rather than a number. Five relevant editorial links are worth more than fifty directory links, and every link is reported with its live URL.'},
     {q:'Are paid links against Google’s guidelines?',a:'Buying links to manipulate rankings is. My campaigns rely on PR, partnerships and outreach. Where a placement includes a fee (such as a sponsorship), it’s marked with the correct rel attribute.'},
