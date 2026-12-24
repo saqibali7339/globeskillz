@@ -150,7 +150,7 @@ G.footer = (R) => {
       <span><a href="${R}privacy/">Privacy</a> · <a href="${R}terms/">Terms</a> · <a href="${R}sitemap.xml">Sitemap</a></span>
     </div>
   </div>
-</footer>
+<div style="display:flex;justify-content:center;padding:20px 16px 8px"><div google-favorites-btn data-theme="dark"></div></div></footer>
 <a class="wa-float" href="${S.wa}" target="_blank" rel="noopener" aria-label="Chat with Saqib on WhatsApp">${G.icon.wa}</a>`;
 };
 
@@ -191,7 +191,7 @@ G.page = ({ path, title, desc, body, graph = [], crumbs, ogType = 'website', noi
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${R}assets/css/site.css">
 <script type="application/ld+json">${JSON.stringify({ '@context':'https://schema.org', '@graph': fullGraph })}</script>
-</head>
+<script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 ${G.header(R, path)}
 <main id="main">
