@@ -106,7 +106,7 @@ G.services.push(
 </tbody></table>
 <h2>Developer discipline</h2>
 <p>Every change is made on a duplicate theme, reviewed, and published only after it’s been tested. You get a changelog of what changed and why, so your next developer won’t undo it by accident.</p>`,
-  proof:'bookstore',
+  proof:'bookstore', proofWide:true,
   faqs:[
     {q:'Can you edit robots.txt on Shopify?',a:'Yes, through the robots.txt.liquid template. It’s easy to break things, so I only add rules that solve a specific problem I’ve confirmed in Search Console.'},
     {q:'Should Shopify tag pages be indexed?',a:'Usually not. Most tag pages are thin filtered views. The exception is a tag combination that matches real search demand. In that case it’s usually better to create a dedicated collection for it.'},
@@ -144,7 +144,7 @@ G.services.push(
 <li><b>Links to related collections</b> to help both shoppers and crawlers</li></ol>
 <h2>Proof: CTR is a ranking lever</h2>
 <p>For a lashes and brows brand, rewritten titles, descriptions and rich results brought click-through rate to <b>5.2%</b>, well above the store’s average, while positions stayed about the same. More clicks from the same rankings is the quickest win in SEO.</p>`,
-  proof:'lashes',
+  proof:'lashes', proofWide:true,
   faqs:[
     {q:'How much text should a Shopify collection page have?',a:'Enough to answer the shopper’s questions. That’s usually 50–80 words above the grid and 300–700 words of guide and FAQ below it. Length on its own doesn’t rank, but helpful content does.'},
     {q:'Do you use AI to write product descriptions?',a:'I use AI for research and first drafts, then write and edit every page by hand for accuracy, your brand voice and real product knowledge. Unedited AI copy is the kind of thin content Google’s updates target.'},
@@ -177,7 +177,7 @@ G.services.push(
 <h2>Built for Google and for AI answers</h2>
 <p>AI Overviews, ChatGPT and Perplexity pull from pages that answer clearly, define terms and back up their claims. Every piece is structured for this: a direct answer up top, scannable sections, comparison tables and a named author with real credentials.</p>
 <blockquote>The jewelry store in my results grew from a brand-new domain to 2.81M impressions in three months. Content clusters around its main collections did most of that work.</blockquote>`,
-  proof:'jewelry',
+  proof:'jewelry', proofWide:true,
   faqs:[
     {q:'How many blog posts does a Shopify store need?',a:'Fewer than most people think. Ten excellent, well-linked guides around your main collections usually beat a hundred thin posts. Quality and internal linking matter more than how often you publish.'},
     {q:'Who writes the content?',a:'I plan and edit everything. Writing is done by me or by experienced e-commerce writers I’ve worked with for years. Your team adds product expertise, and that first-hand input is what makes the content stand out.'},
@@ -285,7 +285,7 @@ G.services.push(
 <li>One About page that’s the authoritative source of brand facts</li>
 <li>Consistent schema across every template, linked with <code>@id</code></li></ul>
 <div class="callout"><b>Honest note:</b> AI visibility is newer and harder to measure than rankings. I report what can be measured, which is prompt checks and AI-referral traffic in GA4, and I don’t promise placements.</div>`,
-  proof:'courses',
+  proof:'courses', proofWide:true,
   faqs:[
     {q:'What is GEO or AEO?',a:'Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) both mean optimizing so AI assistants and AI Overviews mention and cite your brand. In practice it’s SEO with extra focus on entity clarity, structured data and quotable content.'},
     {q:'Can I pay to appear in ChatGPT answers?',a:'Not in organic answers. Visibility comes from being a trusted, well-described and well-cited source, which is what this service works on.'},
