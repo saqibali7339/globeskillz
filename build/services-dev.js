@@ -94,7 +94,7 @@ G.services.push(
 <tr><td>Too many font weights and families</td><td>Slower first render</td></tr>
 <tr><td>Sliders and videos above the fold</td><td>Poor LCP</td></tr></tbody></table>
 <div class="callout"><b>No “speed booster” apps.</b> Most of them add another script to fix scripts. All work is done in your theme code.</div>`,
-  proof:'scaleup',
+  proof:'scaleup', proofWide:true,
   faqs:[
     {q:'Does page speed affect Shopify SEO?',a:'Yes. Core Web Vitals are part of Google’s page experience signals. They work more as a tie-breaker than a main ranking factor, but speed has a big effect on conversion rate, especially on mobile.'},
     {q:'Why is my Shopify store slow?',a:'Usually it’s app scripts, large unoptimized images and leftover code from removed apps. Shopify’s hosting and CDN are fast; the slowdown almost always comes from the theme and apps.'},
@@ -131,7 +131,7 @@ G.services.push(
 <li>Launch, then redirect upload and immediate verification</li>
 <li>Eight weeks of monitoring and fixes</li></ol>
 <p>I’ve worked with WooCommerce stores, including <a href="../../work/">Albarik</a>, a 6-department megastore in Pakistan, so I know both platforms well.</p>`,
-  proof:'albarik',
+  proof:'albarik', proofWide:true,
   faqs:[
     {q:'Will I lose SEO rankings moving to Shopify?',a:'A short dip in the first 2–4 weeks is normal while Google processes the redirects. With a complete redirect map and matching content, most stores recover within 4–8 weeks and often improve after that, because Shopify is faster.'},
     {q:'Can I keep my URLs exactly the same?',a:'Not entirely, because Shopify’s URL prefixes are fixed. Product handles can usually stay the same, so the only change is the prefix, which keeps redirects clean.'},
