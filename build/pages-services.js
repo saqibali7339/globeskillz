@@ -1,8 +1,8 @@
 // Service page template + services hub
-G.proofBlock = (R, key) => {
+G.proofBlock = (R, key, wide) => {
   if (G.cases[key]) {
     const c = G.cases[key];
-    return `<div class="proof">
+    return `<div class="proof${wide ? ' proof-wide' : '' }">
       <img src="${R}assets/projects/${c.img}" alt="Google Search Console, 3 months: ${c.clicks} clicks, ${c.imp} impressions — ${G.esc(c.title)}" width="900" height="${c.h}" loading="lazy">
       <div><span class="eyebrow">Real client data</span><h3>${G.esc(c.title)}</h3><p class="muted">${G.esc(c.note)}</p>
         <dl class="case-stats"><div class="c"><dt>Clicks</dt><dd>${c.clicks}</dd></div><div class="i"><dt>Impr.</dt><dd>${c.imp}</dd></div><div><dt>CTR</dt><dd>${c.ctr}</dd></div><div><dt>Pos.</dt><dd>${c.pos}</dd></div></dl>
@@ -77,7 +77,7 @@ G.renderService = (s) => {
 
 <section class="section"><div class="container">
   <div class="sec-head"><span class="eyebrow">Proof</span><h2>${s.proof==='reviews'?'What clients say':s.proof==='work'?'Stores I’ve built':'Results from a real client'}</h2></div>
-  ${G.proofBlock(R, s.proof)}
+  ${G.proofBlock(R, s.proof, s.proofWide)}
 </div></section>
 
 <section class="section section-bg"><div class="container">
